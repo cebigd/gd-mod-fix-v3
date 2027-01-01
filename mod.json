@@ -1,0 +1,55 @@
+{
+    "geode": "6.2.0",
+    "gd": {
+        "win": "2.2091",
+        "mac": "2.2091",
+        "android": "2.2091"
+    },
+    "id": "tuo-nome.deathcam-gd",
+    "name": "DeathCam GD",
+    "version": "v1.0.0",
+    "developer": "TuoNome",
+    "description": "Quando muori puoi zoomare con la rotellina del mouse direttamente sul frame esatto della morte (senza hitbox né spostamenti della visuale).",
+    "tags": [
+        "gameplay",
+        "utility"
+    ],
+    "settings": {
+        "enabled": {
+            "type": "bool",
+            "name": "Attiva DeathCam",
+            "description": "Abilita lo zoom con la rotellina del mouse quando muori.",
+            "default": true
+        },
+        "auto-pause-on-death": {
+            "type": "bool",
+            "name": "Blocca respawn automatico",
+            "description": "Se attivo, il frame di morte resta fermo finché non premi R o Invio. Se spento, si ferma appena usi la rotellina.",
+            "default": true
+        },
+        "max-zoom": {
+            "type": "float",
+            "name": "Zoom massimo",
+            "description": "Limite massimo di ingrandimento sul punto di morte.",
+            "default": 6,
+            "min": 2,
+            "max": 10,
+            "control": {
+                "slider": true,
+                "slider-step": 0.5
+            }
+        },
+        "zoom-step": {
+            "type": "float",
+            "name": "Sensibilità rotellina",
+            "description": "Quanto velocemente cambia lo zoom ad ogni scatto della rotellina.",
+            "default": 0.2,
+            "min": 0.05,
+            "max": 0.5,
+            "control": {
+                "slider": true,
+                "slider-step": 0.02
+            }
+        }
+    }
+}
